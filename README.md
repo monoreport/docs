@@ -1,0 +1,2 @@
+# docs
+Official MonoReport documentation
