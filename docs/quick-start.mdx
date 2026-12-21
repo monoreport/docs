@@ -1,0 +1,66 @@
+---
+id: quick-start
+title: Quick Start
+sidebar_label: Quick Start
+description: Generate a first DOCX document from a Word template and JSON data, and try an interactive field-substitution example.
+---
+
+import TemplateSimulation from '@site/src/components/TemplateSimulation';
+
+# Quick Start
+
+This guide generates a first invoice document from a DOCX template and JSON data. You can render it with a local MonoReport installation or explore published examples in the [Playground](https://demo.monoreport.net/).
+
+## 1. Create a Template
+
+1. Create a new document in Microsoft Word or another DOCX-compatible editor.
+2. Add the invoice heading and customer fields:
+
+   ```text
+   INVOICE {Invoice.Number}
+   Bill to: {Customer.Name}
+   ```
+
+3. Add a table with a header row, a dedicated marker row containing `{For:Items}`, a data row with `{Description}` and `{Amount number "#,##0.00"}`, a marker row containing `{/For}`, and a total row with `{Total number "#,##0.00"}`. Keep each loop marker in its own row (or its own paragraph in a paragraph loop), and keep headers and totals outside the repeated region.
+4. Save the document as `invoice.template.docx`.
+
+Create a JSON file named `invoice.json` next to the template:
+
+```json
+{
+  "Invoice": { "Number": "INV-2026-001" },
+  "Customer": { "Name": "Acme Corporation" },
+  "Items": [
+    { "Description": "Website design", "Amount": 1200 },
+    { "Description": "Hosting", "Amount": 150 }
+  ],
+  "Total": 1350
+}
+```
+
+## 2. Generate the Document
+
+After [installing MonoReport](./installation.md), call the render endpoint. The `template` form field uploads the DOCX file, and the `data` form field contains the JSON text:
+
+```bash
+curl -X POST http://localhost:8080/api/document/render \
+  -F "template=@invoice.template.docx" \
+  -F "data=<invoice.json" \
+  -o invoice.docx
+```
+
+MonoReport removes the `{For:Items}` and `{/For}` marker rows, repeats the data row for each item, substitutes the field values, and writes the result to `invoice.docx`. Inserted values inherit the formatting of the template expressions, and the template's supported layout and styling are preserved.
+
+To try examples without installing MonoReport, open the [Playground](https://demo.monoreport.net/), choose a published template in the Template Library, and use **Try It** to experiment with its files and data in your browser.
+
+## 3. Interactive Example
+
+The example below illustrates how template fields take values from JSON data. Edit the JSON on the left and the document preview updates immediately.
+
+<TemplateSimulation />
+
+## Next Steps
+
+1. [Template Library](./template-library.md) — manage templates, versions, datasets, and previews in the web interface.
+2. [Installation](./installation.md) — review Docker requirements and operations notes.
+3. [MonoReport website](https://monoreport.net/) — product overview, features, and updates.
