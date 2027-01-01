@@ -87,21 +87,23 @@
   --mr-line: #e7e7e4;
   --mr-line-2: #cfcfcb;
   --mr-wash: #f2f2f0;
-  --mr-accent: #b8431f;
-  --mr-accent-hover: #983516;
-  --mr-accent-ink: #9a3618;
-  --mr-accent-wash: #f7ebe5;
-  --mr-accent-line: #e8cabd;
+  --mr-accent: #27834f;
+  --mr-accent-hover: #1b6339;
+  --mr-accent-ink: #1f6e42;
+  --mr-accent-wash: #e8f3ec;
+  --mr-accent-line: #c3ddcd;
+  --mr-warning-wash: #f7ebe5;
+  --mr-warning-line: #e8cabd;
   --mr-sans: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --mr-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
-  --ifm-color-primary: #b8431f;
-  --ifm-color-primary-dark: #983516;
-  --ifm-color-primary-darker: #8a2f13;
-  --ifm-color-primary-darkest: #6f260f;
-  --ifm-color-primary-light: #c55331;
-  --ifm-color-primary-lighter: #cf6747;
-  --ifm-color-primary-lightest: #e8cabd;
+  --ifm-color-primary: #27834f;
+  --ifm-color-primary-dark: #1f6e42;
+  --ifm-color-primary-darker: #1b6339;
+  --ifm-color-primary-darkest: #14502e;
+  --ifm-color-primary-light: #30985c;
+  --ifm-color-primary-lighter: #3aa96b;
+  --ifm-color-primary-lightest: #c3ddcd;
 
   --ifm-font-family-base: var(--mr-sans);
   --ifm-font-family-monospace: var(--mr-mono);
@@ -150,7 +152,7 @@
   --ifm-alert-padding-vertical: 14px;
   --ifm-alert-padding-horizontal: 16px;
 
-  --docusaurus-highlighted-code-line-bg: rgba(184, 67, 31, 0.1);
+  --docusaurus-highlighted-code-line-bg: rgba(39, 131, 79, 0.1);
   --prism-background-color: var(--mr-wash);
   --prism-color: var(--mr-ink-2);
 }
@@ -164,19 +166,21 @@
   --mr-line: #2c2f2c;
   --mr-line-2: #454945;
   --mr-wash: #202320;
-  --mr-accent: #e88763;
-  --mr-accent-hover: #f09b7b;
-  --mr-accent-ink: #f0a082;
-  --mr-accent-wash: #2a1c16;
-  --mr-accent-line: #5a3829;
+  --mr-accent: #5bc488;
+  --mr-accent-hover: #8ae4b1;
+  --mr-accent-ink: #7bdda6;
+  --mr-accent-wash: #16281e;
+  --mr-accent-line: #365f46;
+  --mr-warning-wash: #2a1c16;
+  --mr-warning-line: #5a3829;
 
-  --ifm-color-primary: #e88763;
-  --ifm-color-primary-dark: #d97551;
-  --ifm-color-primary-darker: #c96946;
-  --ifm-color-primary-darkest: #b35a38;
-  --ifm-color-primary-light: #f09b7b;
-  --ifm-color-primary-lighter: #f4ab90;
-  --ifm-color-primary-lightest: #f8ccba;
+  --ifm-color-primary: #5bc488;
+  --ifm-color-primary-dark: #45b174;
+  --ifm-color-primary-darker: #3aa56a;
+  --ifm-color-primary-darkest: #2f8b59;
+  --ifm-color-primary-light: #6fd69a;
+  --ifm-color-primary-lighter: #7bdda6;
+  --ifm-color-primary-lightest: #a8ebc4;
 
   --ifm-background-color: var(--mr-paper);
   --ifm-background-surface-color: var(--mr-surface);
@@ -209,7 +213,7 @@
   --ifm-blockquote-border-color: var(--mr-accent-line);
   --ifm-blockquote-color: var(--mr-ink-2);
 
-  --docusaurus-highlighted-code-line-bg: rgba(232, 135, 99, 0.15);
+  --docusaurus-highlighted-code-line-bg: rgba(91, 196, 136, 0.15);
   --prism-background-color: var(--mr-wash);
   --prism-color: var(--mr-ink-2);
 }
@@ -229,12 +233,12 @@ body {
 }
 
 ::selection {
-  background: #f0d6c9;
+  background: #cfe8d8;
   color: var(--mr-ink);
 }
 
 [data-theme='dark'] ::selection {
-  background: #5a3829;
+  background: #2a4b39;
 }
 
 :focus-visible {
@@ -432,8 +436,8 @@ pre[class*='codeBlock'] {
 }
 
 .alert--warning {
-  --ifm-alert-background-color: var(--mr-accent-wash);
-  --ifm-alert-border-color: var(--mr-accent-line);
+  --ifm-alert-background-color: var(--mr-warning-wash);
+  --ifm-alert-border-color: var(--mr-warning-line);
   --ifm-alert-foreground-color: var(--mr-ink-2);
 }
 
@@ -604,13 +608,13 @@ pre[class*='codeBlock'] {
   --aa-font-size: 13.5px;
   --aa-background-color-rgb: 255, 255, 255;
   --aa-input-background-color-rgb: 255, 255, 255;
-  --aa-primary-color-rgb: 184, 67, 31;
+  --aa-primary-color-rgb: 39, 131, 79;
   --aa-muted-color-rgb: 102, 105, 101;
   --aa-muted-color-alpha: 1;
   --aa-text-color-rgb: 22, 23, 22;
-  --aa-selected-color-rgb: 247, 235, 229;
+  --aa-selected-color-rgb: 232, 243, 236;
   --aa-selected-color-alpha: 1;
-  --aa-description-highlight-background-color-rgb: 247, 235, 229;
+  --aa-description-highlight-background-color-rgb: 232, 243, 236;
   --aa-description-highlight-background-color-alpha: 1;
   --aa-icon-color-rgb: 102, 105, 101;
   --aa-panel-border-color-rgb: 231, 231, 228;
@@ -629,13 +633,13 @@ pre[class*='codeBlock'] {
 body[data-theme='dark'] .aa-Autocomplete,
 body[data-theme='dark'] .aa-DetachedContainer,
 body[data-theme='dark'] .aa-DetachedFormContainer {
-  --aa-primary-color-rgb: 232, 135, 99;
+  --aa-primary-color-rgb: 91, 196, 136;
   --aa-muted-color-rgb: 168, 170, 165;
   --aa-text-color-rgb: 242, 242, 240;
   --aa-background-color-rgb: 26, 28, 26;
   --aa-input-background-color-rgb: 32, 35, 32;
-  --aa-selected-color-rgb: 42, 28, 22;
-  --aa-description-highlight-background-color-rgb: 42, 28, 22;
+  --aa-selected-color-rgb: 22, 40, 30;
+  --aa-description-highlight-background-color-rgb: 22, 40, 30;
   --aa-icon-color-rgb: 168, 170, 165;
   --aa-panel-border-color-rgb: 44, 47, 44;
   --aa-input-border-color-rgb: 69, 73, 69;

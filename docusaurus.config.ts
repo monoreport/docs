@@ -103,7 +103,7 @@ const config: Config = {
       title: 'MonoReport',
       logo: {
         alt: 'MonoReport',
-        src: 'img/logo.svg',
+        src: 'img/logo-color.svg',
         width: 23,
         height: 23,
       },
